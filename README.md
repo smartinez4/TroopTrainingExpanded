@@ -1,5 +1,7 @@
 # Troop Training Expanded
 
+https://www.nexusmods.com/mountandblade2bannerlord/mods/9148
+
 A Mount & Blade II: Bannerlord mod that adds configurable training fights to town arenas. Players can fight selected troops which will gain promotions if the player defeats them. Bring companions as allies, or duel them while earning combat XP.
 
 At the end of the training mission, selected soldiers who were defeated receive promotion XP and a confirmation message. Upgrade them from the party screen. Companions and troops with no further upgrade do not receive promotion XP.
